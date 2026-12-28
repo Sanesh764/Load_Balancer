@@ -38,8 +38,6 @@ const servers=[
 const balancer=new WeightedLeastConnectionLoadBalaner(servers);
 
 // console.log(balancer.acquire(servers).id);
-
-
 for(let i=0;i<5;i++){
     const lease=balancer.acquire();
     console.log("selected:",lease.server.id);
@@ -47,6 +45,5 @@ for(let i=0;i<5;i++){
     lease.release();
     console.log("After completion:",lease.server.activeConnections);
     console.log("---");
-    
-    
+     
 }
