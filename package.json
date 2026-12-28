@@ -1,0 +1,10 @@
+﻿{
+  "name": "load-balancer-gateway",
+  "private": true,
+  "scripts": {
+    "nginx:start": "powershell -Command \"Start-Process 'C:\\Users\\ASUS\\nginx-1.31.11\\nginx.exe' -ArgumentList '-p', 'C:\\Users\\ASUS\\nginx-1.31.11', '-c', '$PWD\\nginx.conf' -WindowStyle Hidden\"",
+    "nginx:reload": "C:\\Users\\ASUS\\nginx-1.31.11\\nginx.exe -p C:\\Users\\ASUS\\nginx-1.31.11 -c \"%cd%\\nginx.conf\" -s reload",
+    "nginx:test": "C:\\Users\\ASUS\\nginx-1.31.11\\nginx.exe -p C:\\Users\\ASUS\\nginx-1.31.11 -c \"%cd%\\nginx.conf\" -t",
+    "nginx:stop": "powershell -Command \"Stop-Process -Name nginx -Force -ErrorAction SilentlyContinue\""
+  }
+}
